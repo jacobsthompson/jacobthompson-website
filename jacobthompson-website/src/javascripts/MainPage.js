@@ -25,15 +25,17 @@ const srcs = [
     ['Balloons and Burgers', 'assets/planets/planet-BK.png', 'A web project that links the live location of WindBorne Solution weather balloons with the geolocations of Burger Kings around the world. Programmed in Node.js, MapLibre GL, JSON, Python, and the WindBorne API.', '2025', 'https://balloons-and-burgers.vercel.app/', 'external', 'Coding'],
     ['Sunset Media Wave', 'assets/planets/planet-SMW.png', 'Sunset Media Wave is a non-profit youth program and the largest archive of high school art online. I have been a Web Developer and Design Consultant at SMW for 5 years. I design posts and improve categorization and searching. Programmed in WordPress, Elementor, and HTML/CSS.', '2021-', 'https://www.sunsetmediawave.org/', 'external', 'Coding'],
     ['PASC', 'assets/planets/planet-PASC.png', 'The Progress Assessment Scheduling Calendar is a proprietary application developed during my Capstone Internship, with the U.S Department of State Diplomacy Lab, as Project Manager, Frontend Developer, and UI/UX Designer. Programmed in React.JS, Electron, Flask Python, and PostgreSQL.', '2024', 'https://www.youtube.com/embed/2DXrCV1i6EI', 'internal', 'Coding'],
-    [null, 'assets/planets/planetX.png', null, null, null, null],
+    ['Gotham City Outpost', 'assets/planets/planet-GCO.png', 'A full website redesign project for Gotham City Outpost, a third-space boutique in the Southside Mall in Oneonta, NY. Designed in Figma and implemented in Wordpress.',  '2026', 'https://gothamcityoutpost.com/', 'external', 'Coding'],
     ['UC Merced', 'assets/planets/planet-UCM.png', 'My portfolio of promotional assets I made as the Team Lead and Graphic Designer for the UC Merced Marketing Communications Social Media Team. Designs include fliers, logos, thumbnails, and social media posts. Made in Adobe Illustrator.', '2023-2025', null, 'internal', 'Design'],
     ['A Digital Duck', 'assets/planets/planet-Duck.png', 'My final project for my freshman year Creative Coding class. An interactive simulator of a AI duck that eats, swims, walks, and quacks. Pick up the ducks or feed them breadcrumbs. Programmed in Processing Java and P5.JS. Featured at the 2021 GAMWS Winter Showcase.', '2021', "https://editor.p5js.org/jacobsthompson/full/KRplqbcFJ", 'internal', 'Coding'],
     ['River Cleanup', 'assets/planets/planet-River.png', 'My final project for my sophomore year Biological Conservation class. A high-score game about the real life goal of filtering trash, oil, and diseases out of water while leaving fish and plant life alone. Programmed in Processing Java and P5.JS.', '2022', "https://editor.p5js.org/jacobsthompson/full/eJ2FqNfXT", 'internal', 'Coding'],
     ['Graphic Design', 'assets/planets/planet-Ai.png', 'My portfolio of freelance Graphic Design work made over the years for a wide variety of clients, including: Sunset Media Wave, Uncivilized, Swell Foop, Ellis Tom, etc. Made in Adobe Illustrator and Adobe Photoshop.', '2019-', null, 'internal', 'Design'],
-    [null, 'assets/planets/planetX-1.png', null, null, null, null]
+    ['Video Projects', 'assets/planets/planet-Vid.png', 'A collection of videography projects made solo, including filming and editing. The two most recent projects are a promotional video for the Caroga Arts SPACE music program during my time as the AV Intern, and the NCTC Satellite acting program.', '2026', ['https://www.youtube.com/watch?v=oC9r0R37Pew','https://www.youtube.com/watch?v=mCjBlTg-3oo'], 'internal', 'Design']
 ];
 
 const mobileSrcs = [
+    srcs[4],
+    srcs[9],
     srcs[0],
     srcs[5],
     srcs[1],

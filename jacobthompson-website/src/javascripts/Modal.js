@@ -179,6 +179,22 @@ function ModalContent({src, toggleModal}) {
                     </div>
                 </>
             );
+        case 'Video Projects':
+            return (
+                <>
+                    <ModalHeader title={title} image={srcImage} toggleModal={toggleModal}/>
+                    <div className="modal" id="youtube">
+                        <iframe className="youtube-video" title="youtube-video" src={srcLink[0]} style={{
+                            width: resizeVideo.width,
+                            minHeight: resizeVideo.height
+                        }}/>
+                        <iframe className="youtube-video" title="youtube-video" src={srcLink[1]} style={{
+                            width: resizeVideo.width,
+                            minHeight: resizeVideo.height
+                        }}/>
+                    </div>
+                </>
+            );
     }
 }
 
