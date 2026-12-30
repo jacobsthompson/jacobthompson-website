@@ -182,7 +182,7 @@ function ModalContent({src, toggleModal}) {
         case 'Video Projects':
             return (
                 <>
-                    <ModalHeader title={title} image={srcImage} toggleModal={toggleModal}/>
+                    <ModalHeader title={srcTitle} image={srcImage} toggleModal={toggleModal}/>
                     <div className="modal" id="youtube">
                         <iframe className="youtube-video" title="youtube-video" src={srcLink[0]} style={{
                             width: resizeVideo.width,
